@@ -1,6 +1,8 @@
-# Blinkit - quick-commerce analytics in SQL Server and Power BI
+[![The cover of the Blinkit case study](images/00-cover.png)](docs/case-study.pdf)
 
-![The overview page of the Blinkit Power BI report](screenshots/01-overview.png)
+**[Read the case study (PDF)](docs/case-study.pdf)** · 9 pages, with the model, the numbers and the limits
+
+# Blinkit - quick-commerce analytics in SQL Server and Power BI
 
 Orders, customers, products, deliveries, stock and marketing for a grocery quick-commerce
 operation, cleaned and modelled in SQL Server and reported as seven content pages plus a landing
@@ -83,6 +85,8 @@ the same model in Power BI is [`screenshots/08-powerbi-data-model.png`](screensh
 
 ## The report
 
+![The overview page of the Blinkit Power BI report](screenshots/01-overview.png)
+
 | Page | Question it answers |
 | --- | --- |
 | [Overview](screenshots/01-overview.png) | Revenue, orders, customers and delivery status at a glance |
@@ -108,7 +112,10 @@ Every figure on those pages, with the page it appears on, is listed in
   Regular and 5,478 Inactive customers - at a 68.38% retention rate. The inactive segment holds
   12,708 orders, which makes it the clearest target for reactivation.
 - **237 products at a 29.62% average margin**, 449,854 units sold. Stock received was 259,530
-  against 129,772 damaged.
+  against 129,772 damaged. That is a 50% damage rate, which is not credible as a real operation: the
+  Products page splits damaged against received at 33.33% to 66.67%, a different denominator, and the
+  extract behaves like generated data. Read it as a property of the generated extract, not as an
+  operational finding.
 - **Marketing is evenly spread and evenly efficient**: 741.1K spend, 7M impressions, 2M clicks,
   544K conversions (31.51%), with channel ROI between 298.91% on Email and 303.18% on SMS.
 
@@ -116,8 +123,10 @@ Every figure on those pages, with the page it appears on, is listed in
 
 ```
 README.md                             this file
+images/00-cover.png                   the cover of the case study
 screenshots/                          the seven report pages, the landing page, the Power BI model,
                                       the SQL Server diagram and a working T-SQL script
+docs/case-study.pdf                   the written case study, 9 pages
 docs/data-model.md                    the twelve SQL Server tables and the Power BI model
 docs/report-metrics.md                every figure in the report and the page it appears on
 sql/01_lookup_tables_and_checks.sql   one working T-SQL script, transcribed from the screenshot
