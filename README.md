@@ -145,3 +145,7 @@ script captured in [`screenshots/10-tsql-script.png`](screenshots/10-tsql-script
 into a file so it can be read as text. The window in that screenshot ends part-way down the last
 line of the final statement, so that line is transcribed from the part of it that is visible and the
 statement ends there; the rest of the script is complete.
+
+---
+
+Code in this repository is [MIT licensed](LICENSE). The written documents and images are © 2026 Adham Reda.
