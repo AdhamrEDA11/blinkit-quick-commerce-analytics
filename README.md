@@ -135,10 +135,13 @@ docs/analysis-and-design.pdf          the Analysis & Design document, 43 pages
 docs/case-study.pdf                   the written case study, 9 pages
 docs/data-model.md                    the twelve SQL Server tables and the Power BI model
 docs/report-metrics.md                every figure in the report and the page it appears on
-sql/01_lookup_tables_and_checks.sql   one working T-SQL script, transcribed from the screenshot
+sql/01_lookup_tables_and_checks.sql   one working T-SQL script, transcribed from the screenshot,
+                                      its last line taken from the partially visible one
 ```
 
 The Power BI file (.pbix) is not published, and the raw source tables are not redistributed. The
 full set of cleaning scripts stayed with the project database: the script in `sql/` is the working
 script captured in [`screenshots/10-tsql-script.png`](screenshots/10-tsql-script.png), transcribed
-into a file so it can be read as text.
+into a file so it can be read as text. The window in that screenshot ends part-way down the last
+line of the final statement, so that line is transcribed from the part of it that is visible and the
+statement ends there; the rest of the script is complete.

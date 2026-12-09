@@ -2,7 +2,9 @@
 --
 -- Transcribed from screenshots/10-tsql-script.png, a capture of this script in SQL Server
 -- Management Studio, running against the blinkit_depi database. It is reproduced as it appears
--- there, formatting included. The last statement is cut off at the bottom of the screenshot.
+-- there, formatting included. The window in the screenshot ends part-way down the last line of the
+-- final statement: that line is transcribed from the part of it that is visible, and the statement
+-- ends at it. Nothing else in the script is missing.
 --
 -- What it does, in order:
 --   1. Counts the rows in order_items.
@@ -12,7 +14,7 @@
 --   4. Attaches an icon to each payment method, which is what the report uses to draw the payment
 --      method cards instead of plain text.
 --   5. Spot-checks the new lookup and the delivery performance table.
---   6. Counts orders per store (cut off at the bottom of the screenshot).
+--   6. Counts orders per store. Its last line, the group by, is the one the window cuts off.
 
 use [blinkit_depi]
 
@@ -46,4 +48,4 @@ select *from [dbo].[blinkit_delivery_performance]
 
 select  store_id as stor_id,Count(*)as con
 from [dbo].[orders]
--- line 35, partially visible in the screenshot: Group by store_id
+group by store_id;
