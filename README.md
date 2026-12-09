@@ -1,12 +1,16 @@
-[![The cover of the Blinkit case study](images/00-cover.png)](docs/case-study.pdf)
+[![The cover of the Blinkit Analysis & Design document](images/00-analysis-and-design.png)](docs/analysis-and-design.pdf)
 
-**[Read the case study (PDF)](docs/case-study.pdf)** · 9 pages, with the model, the numbers and the limits
+**[Read the Analysis & Design document (PDF)](docs/analysis-and-design.pdf)** · 43 pages, with the analysis, the design of every page, and how each figure was validated
 
 # Blinkit - quick-commerce analytics in SQL Server and Power BI
 
 Orders, customers, products, deliveries, stock and marketing for a grocery quick-commerce
 operation, cleaned and modelled in SQL Server and reported as seven content pages plus a landing
 page in Power BI, covering 2023 to 2025.
+
+[![The cover of the Blinkit case study](images/00-cover.png)](docs/case-study.pdf)
+
+**[Read the case study (PDF)](docs/case-study.pdf)** · 9 pages, with the model, the numbers and the limits
 
 | | |
 | --- | --- |
@@ -123,9 +127,11 @@ Every figure on those pages, with the page it appears on, is listed in
 
 ```
 README.md                             this file
+images/00-analysis-and-design.png     the cover of the Analysis & Design document
 images/00-cover.png                   the cover of the case study
 screenshots/                          the seven report pages, the landing page, the Power BI model,
                                       the SQL Server diagram and a working T-SQL script
+docs/analysis-and-design.pdf          the Analysis & Design document, 43 pages
 docs/case-study.pdf                   the written case study, 9 pages
 docs/data-model.md                    the twelve SQL Server tables and the Power BI model
 docs/report-metrics.md                every figure in the report and the page it appears on
