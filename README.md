@@ -20,9 +20,9 @@ page in Power BI, covering 2023 to 2025.
 | **Report** | Seven content pages plus a landing page: overview, orders, customers, products, delivery, inventory, marketing |
 | **Answer** | 232.27M revenue at a 4,645 average order value; 29.8% of deliveries arrive late; orders are spread almost evenly across four payment methods and marketing spend across four channels |
 
-![The landing page of the seven-page Power BI report.](screenshots/01-overview.png)
+![The landing page of the eight-page Power BI report.](screenshots/01-overview.png)
 
-*The landing page of the seven-page Power BI report.*
+*The landing page of the eight-page Power BI report.*
 
 **The question.** How much revenue came in, which customers stopped buying, how many deliveries ran late, how much stock was written off, and which campaign actually paid for itself?
 
