@@ -24,6 +24,8 @@ page in Power BI, covering 2023 to 2025.
 
 *The landing page of the eight-page Power BI report.*
 
+**Dashboard PDF:** [`dashboard/Blinkit-Dashboard.pdf`](dashboard/Blinkit-Dashboard.pdf) · Static PDF of the 8-page Power BI report, exported 11 December 2026, with the date filter the report carries.
+
 **The question.** How much revenue came in, which customers stopped buying, how many deliveries ran late, how much stock was written off, and which campaign actually paid for itself?
 
 **What it found.**
